@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "marca": "Toyota",
+    "modelo": "Corolla",
+    "anio": 2022,
+    "imagen": "https://storage.googleapis.com/fotosautos/automotora/SMSA/983/1194530/TOYOTA-COROLLA-cegavo.webp"
+  },
+  {
+    "id": 2,
+    "marca": "Hyundai",
+    "modelo": "Creta",
+    "anio": 2023,
+    "imagen": "https://storage.googleapis.com/fotosautos/automotoras/sinwm/1081/01011155625-1-1-3.jpg"
+  },
+  {
+    "id": 3,
+    "marca": "Mazda",
+    "modelo": "CX-5",
+    "anio": 2021,
+    "imagen": "https://storage.googleapis.com/fotosautos/automotoras/sinwm/1082/01011191455-1-1-3.jpg"
+  }
+]
